@@ -65,7 +65,7 @@ test.describe("Todo Management", () => {
   });
 
   test("should delete a todo", async ({ page }) => {
-    // Create a new todo first
+    // Create a new todo first,
     const todoInput = page.locator(
       'input[placeholder="What needs to be done?"]',
     );
