@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(timeout 25 node backend/server.js)",
+      "Bash(node backend/server.js)",
+      "Bash(npm install *)",
+      "Bash(npm uninstall *)",
+      "Bash(node -e \"console.log\\(require\\('./node_modules/express-session/package.json'\\).version\\); console.log\\('express:', require\\('./node_modules/express/package.json'\\).version\\); console.log\\('connect-mongo:', require\\('./node_modules/connect-mongo/package.json'\\).version\\);\")",
+      "Bash(node -e \"console.log\\('mongoose:', require\\('./node_modules/mongoose/package.json'\\).version\\);\")",
+      "Bash(curl -s -X POST http://localhost:5000/api/auth/register -H \"Content-Type: application/json\" -d '{\"username\":\"testuser_005\",\"password\":\"testpass123\"}')"
+    ]
+  }
+}

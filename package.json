@@ -1,0 +1,33 @@
+{
+  "name": "fulltodo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon backend/server.js",
+    "dev:frontend": "cd frontend && npm run dev",
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:report": "playwright show-report",
+    "seed": "node backend/scripts/seedTestUser.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "connect-mongo": "^5.1.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "express-session": "^1.18.0",
+    "mongoose": "^9.6.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.60.0",
+    "nodemon": "^3.1.14"
+  }
+}
